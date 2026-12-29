@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The creative portfolio of Uzma Ishteyaque.">
+  <title>Uzma Ishteyaque | Creative Portfolio</title>
+  <style>
+    :root {
+      --paper: #f6f1e9;
+      --card: #fffdf9;
+      --ink: #302820;
+      --muted: #756b60;
+      --accent: #8b6849;
+      --line: #e5dbcf;
+      --soft: #eee5d9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 22px 0; border-bottom: 1px solid var(--line);
+    }
+    .brand { font-family: Georgia, serif; font-size: 1.15rem; font-weight: bold; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--muted); font-size: .9rem; }
+    nav a:hover { color: var(--accent); }
+    .hero { padding: 100px 0 82px; max-width: 790px; }
+    .eyebrow {
+      color: var(--accent); text-transform: uppercase; letter-spacing: .18em;
+      font-size: .75rem; font-weight: bold;
+    }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; }
+    h1 { font-size: clamp(3rem, 8vw, 6.3rem); line-height: .98; margin: 18px 0; letter-spacing: -.055em; }
+    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 600px; }
+    .button {
+      display: inline-block; margin-top: 18px; padding: 12px 20px;
+      background: var(--ink); color: white; text-decoration: none;
+      border-radius: 3px; font-size: .9rem;
+    }
+    section { padding: 66px 0; border-top: 1px solid var(--line); }
+    .section-heading { display: flex; gap: 24px; align-items: baseline; margin-bottom: 28px; }
+    .section-heading span { color: var(--accent); font-size: .78rem; letter-spacing: .12em; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 50px; }
+    .about-grid p { color: var(--muted); margin-top: 0; }
+    .note {
+      background: var(--soft); padding: 26px; border-left: 3px solid var(--accent);
+      font-family: Georgia, serif; font-size: 1.15rem;
+    }
+    .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .skill {
+      background: var(--card); border: 1px solid var(--line);
+      padding: 22px; min-height: 125px;
+    }
+    .skill h3 { font-size: 1.25rem; margin: 0 0 8px; }
+    .skill p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .work-card {
+      background: var(--card); border: 1px solid var(--line);
+      padding: 26px; min-height: 150px;
+    }
+    .work-card small { color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
+    .work-card h3 { font-size: 1.45rem; margin: 8px 0; }
+    .work-card p { color: var(--muted); font-size: .92rem; margin: 0; }
+    .contact-box {
+      background: var(--ink); color: #fffaf3; padding: 38px;
+      display: flex; justify-content: space-between; align-items: center; gap: 24px;
+    }
+    .contact-box p { color: #d8cfc4; margin-bottom: 0; }
+    .contact-box a { color: #fffaf3; text-underline-offset: 4px; }
+    footer { padding: 25px 0; color: var(--muted); font-size: .82rem; display: flex; justify-content: space-between; gap: 12px; }
+    @media (max-width: 700px) {
+      header { align-items: flex-start; flex-direction: column; gap: 14px; }
+      nav { gap: 14px; }
+      .hero { padding: 76px 0 62px; }
+      .about-grid, .skills, .work-grid { grid-template-columns: 1fr; }
+      .contact-box { align-items: flex-start; flex-direction: column; }
+      section { padding: 52px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Uzma Ishteyaque</div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Skills</a>
+        <a href="#work">My work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" style="border-top:0">
+        <div class="eyebrow">Personal creative portfolio</div>
+        <h1>Uzma<br>Ishteyaque<span style="color:var(--accent)">.</span></h1>
+        <p>Writing, language, visuals and thoughtful editing — a growing collection of skills, ideas and creative work.</p>
+        <a class="button" href="#work">Explore my work</a>
+      </section>
+
+      <section id="about">
+        <div class="section-heading"><span>01 / ABOUT</span><h2>A little about me</h2></div>
+        <div class="about-grid">
+          <div>
+            <p>I'm Uzma Ishteyaque, an aspiring creative professional interested in writing, subtitling, visual design and video editing.</p>
+            <p>I'm at the beginning of my professional journey, building my skills through practice and exploring the kinds of projects I enjoy. I value clear communication, thoughtful presentation and continuous learning.</p>
+          </div>
+          <div class="note">“Creativity in words, visuals, and everything in between.”</div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="section-heading"><span>02 / SKILLS</span><h2>What I work on</h2></div>
+        <div class="skills">
+          <article class="skill"><h3>Creative writing</h3><p>Developing and expressing ideas through written work.</p></article>
+          <article class="skill"><h3>Subtitling</h3><p>Preparing readable subtitles for video content in different languages.</p></article>
+          <article class="skill"><h3>Thumbnail design</h3><p>Creating clear, eye-catching visuals for video content.</p></article>
+          <article class="skill"><h3>Video editing</h3><p>Editing and arranging video clips into a polished sequence.</p></article>
+          <article class="skill"><h3>Academic assignments</h3><p>Preparing, organising and formatting academic assignment documents.</p></article>
+          <article class="skill"><h3>Visual design</h3><p>Using Canva and other editing tools to create and present visual material.</p></article>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="section-heading"><span>03 / PORTFOLIO</span><h2>Selected work</h2></div>
+        <div class="work-grid">
+          <article class="work-card"><small>Writing</small><h3>Writing samples</h3><p>Add a short writing sample or a link to a document here when you're ready.</p></article>
+          <article class="work-card"><small>Subtitling</small><h3>Subtitle sample</h3><p>Add a short before-and-after example or a sample video with subtitles.</p></article>
+          <article class="work-card"><small>Design</small><h3>Thumbnail designs</h3><p>Replace this space with images of thumbnails you've designed.</p></article>
+          <article class="work-card"><small>Editing & academics</small><h3>Other projects</h3><p>Add video-editing examples or an academic document layout you've prepared.</p></article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-heading"><span>04 / CONTACT</span><h2>Let's connect</h2></div>
+        <div class="contact-box">
+          <div><h2 style="font-size:2rem">Have a project in mind?</h2><p>I'm building my portfolio and open to learning about suitable creative opportunities.</p></div>
+          <p>Email<br><a href="mailto:uzmaishteyaque29@gmail.com">uzmaishteyaque29@gmail.com</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Uzma Ishteyaque</span>
+      <span>Made with care.</span>
+    </footer>
+  </div>
+</body>
+</html>
